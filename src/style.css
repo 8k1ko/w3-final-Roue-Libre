@@ -1,6 +1,100 @@
 @import "tailwindcss";
+@import "@fontsource/playfair-display/700.css";
+@import "@fontsource/playfair-display/900.css";
+@import "@fontsource/space-mono/400.css";
+@import "@fontsource/space-mono/700.css";
+@import "lucide-static/font/lucide.css";
+
+@plugin "daisyui";
+
+/* Thème sombre : la nuit sur la ville (thème par défaut) */
+@plugin "daisyui/theme" {
+  name: "roue-nuit";
+  default: true;
+  prefersdark: false;
+  color-scheme: "dark";
+  --color-base-100: #14121f;
+  --color-base-200: #1c1a2b;
+  --color-base-300: #2a2540;
+  --color-base-content: #f3e9d8;
+  --color-primary: #ff5a2a;
+  --color-primary-content: #1a0f0a;
+  --color-secondary: #f2b24c;
+  --color-secondary-content: #1a1205;
+  --color-accent: #e23a2a;
+  --color-accent-content: #fff4ec;
+  --color-neutral: #3a2f4a;
+  --color-neutral-content: #f3e9d8;
+  --color-info: #6aa7ff;
+  --color-info-content: #0a1424;
+  --color-success: #4cc38a;
+  --color-success-content: #06180f;
+  --color-warning: #f2b24c;
+  --color-warning-content: #1a1205;
+  --color-error: #e23a2a;
+  --color-error-content: #fff4ec;
+  --radius-selector: 0.5rem;
+  --radius-field: 0.25rem;
+  --radius-box: 0.5rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 1;
+  --noise: 0;
+}
+
+/* Thème clair : le coucher de soleil */
+@plugin "daisyui/theme" {
+  name: "roue-jour";
+  default: false;
+  prefersdark: false;
+  color-scheme: "light";
+  --color-base-100: #f5ecdc;
+  --color-base-200: #ece0cc;
+  --color-base-300: #dccdb4;
+  --color-base-content: #1c1a2b;
+  --color-primary: #e04a1c;
+  --color-primary-content: #fff4ec;
+  --color-secondary: #c98a1e;
+  --color-secondary-content: #1a1205;
+  --color-accent: #c62a1c;
+  --color-accent-content: #fff4ec;
+  --color-neutral: #3a2f4a;
+  --color-neutral-content: #f3e9d8;
+  --color-info: #2f6fd0;
+  --color-info-content: #ffffff;
+  --color-success: #2a9a63;
+  --color-success-content: #ffffff;
+  --color-warning: #c98a1e;
+  --color-warning-content: #1a1205;
+  --color-error: #c62a1c;
+  --color-error-content: #fff4ec;
+  --radius-selector: 0.5rem;
+  --radius-field: 0.25rem;
+  --radius-box: 0.5rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 1;
+  --noise: 0;
+}
+
+/* Variables Tailwind */
+@theme {
+  --font-sans: "Space Mono", monospace;
+  --font-serif: "Playfair Display", serif;
+}
+@import "@fontsource/playfair-display/700.css";
+@import "@fontsource/playfair-display/900.css";
+@import "@fontsource/space-mono/400.css";
+@import "@fontsource/space-mono/700.css";
+@import "tailwindcss";
 @import "lucide-static/font/lucide.css";
 
 @plugin "daisyui" {
   themes: light --default, dark;
+}
+@theme {
+  --font-sans: "Space Mono", monospace;
+  --font-serif: "Playfair Display", serif;
 }

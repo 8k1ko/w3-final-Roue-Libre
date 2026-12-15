@@ -1,13 +1,95 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr" data-theme="roue-nuit">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>w3-final-roue-libre</title>
+    <title>Roue Libre | Accueil</title>
   </head>
-  <body>
-    <div id="app"></div>
+  <body class="grid grid-rows-[auto_1fr_auto] min-h-screen">
+
+    <!-- ===== HEADER (identique sur les 3 pages) ===== -->
+    <header class="navbar bg-base-200 px-4 sticky top-0 z-50">
+
+      <div class="navbar-start">
+        <!-- Menu mobile -->
+        <div class="dropdown md:hidden">
+          <div tabindex="0" role="button" class="btn btn-ghost btn-circle" aria-label="Menu">
+            <span class="text-xl"><span class="icon-menu"></span></span>
+          </div>
+          <ul tabindex="0" class="menu dropdown-content bg-base-200 rounded-box z-50 mt-3 w-52 p-2 shadow">
+            <li><a href="./index.html" class="menu-active" aria-current="page">Accueil</a></li>
+            <li><a href="./jeu.html">Le jeu</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Logo -->
+        <a href="./index.html" class="flex items-center gap-2">
+          <svg id="logo-engrenage" class="w-10 h-10 text-primary" viewBox="0 0 100 100" aria-hidden="true">
+            <g fill="currentColor">
+              <rect x="43" y="2" width="14" height="20" rx="3" />
+              <rect x="43" y="2" width="14" height="20" rx="3" transform="rotate(45 50 50)" />
+              <rect x="43" y="2" width="14" height="20" rx="3" transform="rotate(90 50 50)" />
+              <rect x="43" y="2" width="14" height="20" rx="3" transform="rotate(135 50 50)" />
+              <rect x="43" y="2" width="14" height="20" rx="3" transform="rotate(180 50 50)" />
+              <rect x="43" y="2" width="14" height="20" rx="3" transform="rotate(225 50 50)" />
+              <rect x="43" y="2" width="14" height="20" rx="3" transform="rotate(270 50 50)" />
+              <rect x="43" y="2" width="14" height="20" rx="3" transform="rotate(315 50 50)" />
+              <circle cx="50" cy="50" r="34" />
+            </g>
+            <circle cx="50" cy="50" r="20" class="text-base-200" fill="currentColor" />
+            <circle cx="50" cy="50" r="9" class="text-accent" fill="currentColor" />
+          </svg>
+          <span class="font-serif font-black text-xl leading-none">
+            ROUE <span class="text-primary">LIBRE</span>
+          </span>
+        </a>
+      </div>
+
+      <!-- Menu bureau -->
+      <nav class="navbar-center hidden md:flex">
+        <ul class="menu menu-horizontal gap-1">
+          <li><a href="./index.html" class="menu-active" aria-current="page">Accueil</a></li>
+          <li><a href="./jeu.html">Le jeu</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Son + thème -->
+      <div class="navbar-end gap-2">
+        <button id="bouton-son" class="btn btn-ghost btn-circle" aria-label="Activer le son">
+          <span class="text-xl"><span id="icone-son" class="icon-volume-x"></span></span>
+        </button>
+
+        <label class="flex items-center gap-2">
+          <span class="icon-moon"></span>
+          <input type="checkbox" value="roue-jour" class="toggle theme-controller" aria-label="Thème clair" />
+          <span class="icon-sun"></span>
+        </label>
+      </div>
+
+    </header>
+
+    <!-- ===== MAIN (change d'une page à l'autre) ===== -->
+    <main>
+      <h1 class="font-serif text-5xl font-black text-center p-10">
+        ROUE <span class="text-primary">LIBRE</span>
+      </h1>
+    </main>
+
+    <!-- ===== FOOTER (identique sur les 3 pages) ===== -->
+    <footer class="footer footer-center bg-base-200 p-6 text-sm">
+      <aside>
+        <p>
+          Projet étudiant réalisé par Karim Elchoueiri.<br />
+          Techniques d'intégration multimédia, Collège Montmorency.<br />
+          Non affilié aux titulaires des droits.
+        </p>
+        <p class="opacity-70">Roue Libre, un jeu de KIKO&amp;CO</p>
+      </aside>
+    </footer>
+
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
