@@ -84,17 +84,3 @@
   --font-sans: "Space Mono", monospace;
   --font-serif: "Playfair Display", serif;
 }
-@import "@fontsource/playfair-display/700.css";
-@import "@fontsource/playfair-display/900.css";
-@import "@fontsource/space-mono/400.css";
-@import "@fontsource/space-mono/700.css";
-@import "tailwindcss";
-@import "lucide-static/font/lucide.css";
-
-@plugin "daisyui" {
-  themes: light --default, dark;
-}
-@theme {
-  --font-sans: "Space Mono", monospace;
-  --font-serif: "Playfair Display", serif;
-}
