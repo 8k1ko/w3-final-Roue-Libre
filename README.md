@@ -39,7 +39,6 @@ Conformément au plan de cours, toute création assistée par l'IA est déclaré
 - « Créer les 2 thèmes daisyUI à partir de l'image du jeu » : `src/style.css`
 - « Créer le header, le footer et un logo inspiré de l'image du jeu » : `index.html`, `jeu.html`, `contact.html`, `public/favicon.svg`
 - « Thème mémorisé, musique d'ambiance et effet sonore » : `src/main.js`
-- « Contenu des pages Accueil et Le jeu, graphique Chart.js » : `index.html`, `jeu.html`, `src/graphiques.js`
 - « Conversion et compression des médias » : `src/assets/images/*.webp`, `src/assets/videos/trailer.mp4`
 - « Template de courriel aux couleurs du jeu » : template HTML dans EmailJS
 
@@ -47,7 +46,7 @@ Conformément au plan de cours, toute création assistée par l'IA est déclaré
 
 - « Corriger les textes, les sons, les thèmes, les formulaires et les liens du projet » : `index.html`, `jeu.html`, `contact.html`, `src/main.js`, `src/gsap.js`, `src/contact.js`, `src/style.css`, `README.md`
 
-Tout le code a été relu et compris, et je peux l'expliquer.
+
 
 ## Auteur
 
