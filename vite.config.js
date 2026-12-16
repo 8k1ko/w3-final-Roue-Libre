@@ -1,16 +1,16 @@
-import { defineConfig } from 'vite'
-import tailwindcss from '@tailwindcss/vite'
+import { defineConfig } from "vite";
+import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
   plugins: [tailwindcss()],
-  base: './',
+  base: "./",
   build: {
     rolldownOptions: {
       input: {
-        index: 'index.html',
-        jeu: 'jeu.html',
-        contact: 'contact.html',
+        index: "index.html",
+        jeu: "jeu.html",
+        contact: "contact.html",
       },
     },
   },
-})
+});

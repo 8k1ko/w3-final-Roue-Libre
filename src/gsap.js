@@ -1,14 +1,14 @@
-import gsap from "gsap"
-import { ScrollTrigger } from "gsap/ScrollTrigger"
-import { TextPlugin } from "gsap/TextPlugin"
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { TextPlugin } from "gsap/TextPlugin";
 
 export function gsapAnimations() {
-  gsap.registerPlugin(ScrollTrigger, TextPlugin)
+  gsap.registerPlugin(ScrollTrigger, TextPlugin);
 
-  const animations = gsap.matchMedia()
+  const animations = gsap.matchMedia();
 
   animations.add("(prefers-reduced-motion: no-preference)", () => {
-    const logo = document.querySelector("#logo-engrenage")
+    const logo = document.querySelector("#logo-engrenage");
 
     if (logo) {
       gsap.to(logo, {
@@ -17,17 +17,18 @@ export function gsapAnimations() {
         duration: 18,
         repeat: -1,
         ease: "none",
-      })
+      });
     }
 
-    const titreHero = document.querySelector("#titre-hero")
-    const slogan = document.querySelector("#slogan")
-    const boutonJouer = document.querySelector("#bouton-jouer")
+    const titreHero = document.querySelector("#titre-hero");
+    const slogan = document.querySelector("#slogan");
+    const boutonJouer = document.querySelector("#bouton-jouer");
 
     if (titreHero && slogan && boutonJouer) {
-      const texteSlogan = slogan.textContent.trim()
+      const texteSlogan = slogan.textContent.trim();
 
-      gsap.timeline()
+      gsap
+        .timeline()
         .from(titreHero, { y: 35, opacity: 0, duration: 0.8 })
         .fromTo(
           slogan,
@@ -35,10 +36,10 @@ export function gsapAnimations() {
           { text: texteSlogan, duration: 1.4, ease: "none" },
           "-=0.25",
         )
-        .from(boutonJouer, { y: 20, opacity: 0, duration: 0.6 }, "-=0.2")
+        .from(boutonJouer, { y: 20, opacity: 0, duration: 0.6 }, "-=0.2");
     }
 
-    const cartes = document.querySelectorAll(".carte")
+    const cartes = document.querySelectorAll(".carte");
 
     if (cartes.length > 0) {
       gsap.from(cartes, {
@@ -51,10 +52,10 @@ export function gsapAnimations() {
           start: "top 80%",
           toggleActions: "play none none reverse",
         },
-      })
+      });
     }
 
-    const infos = document.querySelectorAll(".infos")
+    const infos = document.querySelectorAll(".infos");
 
     if (infos.length > 0) {
       gsap.from(infos, {
@@ -67,10 +68,10 @@ export function gsapAnimations() {
           start: "top 85%",
           toggleActions: "play none none reverse",
         },
-      })
+      });
     }
 
-    const niveaux = document.querySelectorAll(".niveau")
+    const niveaux = document.querySelectorAll(".niveau");
 
     if (niveaux.length > 0) {
       gsap.from(niveaux, {
@@ -83,13 +84,13 @@ export function gsapAnimations() {
           start: "top 80%",
           toggleActions: "play none none reverse",
         },
-      })
+      });
     }
 
-    const controles = document.querySelector("#controles")
+    const controles = document.querySelector("#controles");
 
     if (controles) {
-      const contenuControles = controles.querySelectorAll("h2, table, .alert")
+      const contenuControles = controles.querySelectorAll("h2, table, .alert");
 
       if (contenuControles.length > 0) {
         gsap.from(contenuControles, {
@@ -102,8 +103,8 @@ export function gsapAnimations() {
             start: "top 80%",
             toggleActions: "play none none reverse",
           },
-        })
+        });
       }
     }
-  })
+  });
 }

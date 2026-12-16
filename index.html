@@ -6,16 +6,36 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Roue Libre | Accueil</title>
   </head>
-  <body class="grid grid-rows-[auto_1fr_auto] min-h-screen">
 
+  <body class="grid grid-rows-[auto_1fr_auto] min-h-screen">
     <header class="navbar bg-base-200 px-4 gap-2 sticky top-0 z-50">
       <a href="./index.html" class="flex items-center gap-2">
-        <svg id="logo-engrenage" class="w-10 h-10 text-primary" viewBox="0 0 100 100">
-          <circle cx="50" cy="50" r="38" fill="none" stroke="currentColor" stroke-width="14" stroke-dasharray="12 8" />
+        <svg
+          id="logo-engrenage"
+          class="w-10 h-10 text-primary"
+          viewBox="0 0 100 100"
+        >
+          <circle
+            cx="50"
+            cy="50"
+            r="38"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="14"
+            stroke-dasharray="12 8"
+          />
           <circle cx="50" cy="50" r="28" fill="currentColor" />
-          <circle cx="50" cy="50" r="10" class="text-accent" fill="currentColor" />
+          <circle
+            cx="50"
+            cy="50"
+            r="10"
+            class="text-accent"
+            fill="currentColor"
+          />
         </svg>
-        <span class="hidden sm:inline font-serif font-black text-xl">ROUE <span class="text-primary">LIBRE</span></span>
+        <span class="hidden sm:inline font-serif font-black text-xl"
+          >ROUE <span class="text-primary">LIBRE</span></span
+        >
       </a>
 
       <ul class="menu menu-horizontal menu-sm md:menu-md mx-auto">
@@ -24,27 +44,53 @@
         <li><a href="./contact.html">Contact</a></li>
       </ul>
 
-      <button id="bouton-son" class="btn btn-ghost btn-circle text-xl" aria-label="Son">
+      <button
+        id="bouton-son"
+        class="btn btn-ghost btn-circle text-xl"
+        aria-label="Son"
+      >
         <span id="icone-son" class="icon-volume-x"></span>
       </button>
-      <input type="checkbox" value="roue-jour" class="toggle theme-controller" aria-label="Thème clair" />
+      <input
+        type="checkbox"
+        value="roue-jour"
+        class="toggle theme-controller"
+        aria-label="Thème clair"
+      />
     </header>
 
     <main>
-
       <!-- HERO -->
       <section class="hero min-h-[85vh]">
         <div class="hero-content flex-col lg:flex-row-reverse gap-10">
-          <img src="./src/assets/images/cover.webp" alt="Affiche du jeu Roue Libre" class="w-full max-w-lg rounded-box shadow-2xl" />
+          <img
+            src="./src/assets/images/cover.webp"
+            alt="Affiche du jeu Roue Libre"
+            class="w-full max-w-lg rounded-box shadow-2xl"
+          />
           <div class="text-center lg:text-left">
-            <h1 id="titre-hero" class="font-serif font-black text-6xl md:text-7xl">
+            <h1
+              id="titre-hero"
+              class="font-serif font-black text-6xl md:text-7xl"
+            >
               ROUE <span class="text-primary">LIBRE</span>
             </h1>
-            <p id="slogan" class="mt-4 min-h-6 tracking-widest uppercase opacity-80"></p>
-            <p class="mt-6 max-w-md">
-              Un monde post-apocalyptique. Une voiture en panne. Cinq minutes pour retrouver les pièces manquantes, la réparer et t'enfuir.
+            <p
+              id="slogan"
+              class="mt-4 min-h-6 tracking-widest uppercase opacity-80"
+            >
+              Répare. Fuis. Avant la fin du temps.
             </p>
-            <a id="bouton-jouer" href="https://8k1ko.itch.io/roue-libre" target="_blank" class="btn btn-primary btn-lg mt-8">
+            <p class="mt-6 max-w-md">
+              Un monde post-apocalyptique. Une voiture en panne. Cinq minutes
+              pour retrouver les pièces manquantes, la réparer et t'enfuir.
+            </p>
+            <a
+              id="bouton-jouer"
+              href="https://8k1ko.itch.io/roue-libre"
+              target="_blank"
+              class="btn btn-primary btn-lg mt-8"
+            >
               <span class="icon-play"></span> Jouer sur itch.io
             </a>
           </div>
@@ -56,23 +102,38 @@
         <div class="max-w-5xl mx-auto grid gap-6 md:grid-cols-3">
           <div class="carte card bg-base-100 shadow">
             <div class="card-body items-center text-center">
-              <span class="text-4xl text-primary"><span class="icon-map"></span></span>
+              <span class="text-4xl text-primary"
+                ><span class="icon-map"></span
+              ></span>
               <h2 class="card-title font-serif text-2xl">Explore</h2>
-              <p>Parcours la ville en ruine à la recherche des pièces marquées d'un cercle rouge.</p>
+              <p>
+                Parcours la ville en ruine à la recherche des pièces marquées
+                d'un cercle rouge.
+              </p>
             </div>
           </div>
           <div class="carte card bg-base-100 shadow">
             <div class="card-body items-center text-center">
-              <span class="text-4xl text-primary"><span class="icon-wrench"></span></span>
+              <span class="text-4xl text-primary"
+                ><span class="icon-wrench"></span
+              ></span>
               <h2 class="card-title font-serif text-2xl">Répare</h2>
-              <p>Rapporte chaque pièce et maintiens E pour remettre ta voiture en état.</p>
+              <p>
+                Rapporte chaque pièce et maintiens E pour remettre ta voiture en
+                état.
+              </p>
             </div>
           </div>
           <div class="carte card bg-base-100 shadow">
             <div class="card-body items-center text-center">
-              <span class="text-4xl text-primary"><span class="icon-timer"></span></span>
+              <span class="text-4xl text-primary"
+                ><span class="icon-timer"></span
+              ></span>
               <h2 class="card-title font-serif text-2xl">Fuis</h2>
-              <p>Le compte à rebours ne pardonne pas : 5 minutes par niveau, pas une de plus.</p>
+              <p>
+                Le compte à rebours ne pardonne pas : 5 minutes par niveau, pas
+                une de plus.
+              </p>
             </div>
           </div>
         </div>
@@ -86,14 +147,18 @@
           <div class="grid gap-6 sm:grid-cols-2 mt-10">
             <div class="infos card bg-base-200">
               <div class="card-body items-center">
-                <span class="text-3xl text-secondary"><span class="icon-calendar"></span></span>
+                <span class="text-3xl text-secondary"
+                  ><span class="icon-calendar"></span
+                ></span>
                 <h3 class="card-title">Date de sortie</h3>
                 <p>17 décembre 2026</p>
               </div>
             </div>
             <div class="infos card bg-base-200">
               <div class="card-body items-center">
-                <span class="text-3xl text-secondary"><span class="icon-monitor"></span></span>
+                <span class="text-3xl text-secondary"
+                  ><span class="icon-monitor"></span
+                ></span>
                 <h3 class="card-title">Plateforme</h3>
                 <p>Windows</p>
               </div>
@@ -101,11 +166,17 @@
           </div>
 
           <div class="mt-10 flex justify-center">
-            <iframe src="https://itch.io/embed/5507944" width="552" height="167" frameborder="0" class="max-w-full" loading="lazy"></iframe>
+            <iframe
+              src="https://itch.io/embed/5507944"
+              width="552"
+              height="167"
+              frameborder="0"
+              class="max-w-full"
+              loading="lazy"
+            ></iframe>
           </div>
         </div>
       </section>
-
     </main>
 
     <footer class="footer footer-center bg-base-200 p-6 text-sm">
