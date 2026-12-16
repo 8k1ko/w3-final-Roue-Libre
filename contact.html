@@ -30,8 +30,43 @@
       <input type="checkbox" value="roue-jour" class="toggle theme-controller" aria-label="Thème clair" />
     </header>
 
-    <main>
-      <h1 class="font-serif text-5xl font-black text-center p-10">Contact</h1>
+    <main class="w-full max-w-xl mx-auto p-4">
+      <form id="formulaire-contact" class="flex flex-col gap-4 max-w-xl">
+        <label class="floating-label">
+          <span>Courriel</span>
+          <input
+            type="email"
+            name="courriel"
+            placeholder="Courriel"
+            class="input w-full"
+            required
+          />
+        </label>
+
+        <label class="floating-label">
+          <span>Sujet</span>
+          <input
+            type="text"
+            name="sujet"
+            placeholder="Sujet"
+            class="input w-full"
+            required
+          />
+        </label>
+
+        <label class="floating-label">
+          <span>Message</span>
+          <textarea
+            name="message"
+            placeholder="Message"
+            class="textarea w-full"
+            required
+          ></textarea>
+        </label>
+
+        <button type="submit" class="btn btn-primary">Envoyer</button>
+        <div id="retour-envoi" role="alert"></div>
+      </form>
     </main>
 
     <footer class="footer footer-center bg-base-200 p-6 text-sm">
