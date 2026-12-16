@@ -8,77 +8,108 @@
   </head>
   <body class="grid grid-rows-[auto_1fr_auto] min-h-screen">
 
-    <!-- ===== HEADER (identique sur les 3 pages) ===== -->
-    <header class="navbar bg-base-200 px-4 sticky top-0 z-50">
+    <header class="navbar bg-base-200 px-4 gap-2 sticky top-0 z-50">
+      <a href="./index.html" class="flex items-center gap-2">
+        <svg id="logo-engrenage" class="w-10 h-10 text-primary" viewBox="0 0 100 100">
+          <circle cx="50" cy="50" r="38" fill="none" stroke="currentColor" stroke-width="14" stroke-dasharray="12 8" />
+          <circle cx="50" cy="50" r="28" fill="currentColor" />
+          <circle cx="50" cy="50" r="10" class="text-accent" fill="currentColor" />
+        </svg>
+        <span class="hidden sm:inline font-serif font-black text-xl">ROUE <span class="text-primary">LIBRE</span></span>
+      </a>
 
-      <div class="navbar-start">
-        <!-- Menu mobile -->
-        <div class="dropdown md:hidden">
-          <div tabindex="0" role="button" class="btn btn-ghost btn-circle" aria-label="Menu">
-            <span class="text-xl"><span class="icon-menu"></span></span>
-          </div>
-          <ul tabindex="0" class="menu dropdown-content bg-base-200 rounded-box z-50 mt-3 w-52 p-2 shadow">
-            <li><a href="./index.html" class="menu-active" aria-current="page">Accueil</a></li>
-            <li><a href="./jeu.html">Le jeu</a></li>
-            <li><a href="./contact.html">Contact</a></li>
-          </ul>
-        </div>
+      <ul class="menu menu-horizontal menu-sm md:menu-md mx-auto">
+        <li><a href="./index.html" class="menu-active">Accueil</a></li>
+        <li><a href="./jeu.html">Le jeu</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
 
-        <!-- Logo -->
-        <a href="./index.html" class="flex items-center gap-2">
-          <svg id="logo-engrenage" class="w-10 h-10 text-primary" viewBox="0 0 100 100" aria-hidden="true">
-            <g fill="currentColor">
-              <rect x="43" y="2" width="14" height="20" rx="3" />
-              <rect x="43" y="2" width="14" height="20" rx="3" transform="rotate(45 50 50)" />
-              <rect x="43" y="2" width="14" height="20" rx="3" transform="rotate(90 50 50)" />
-              <rect x="43" y="2" width="14" height="20" rx="3" transform="rotate(135 50 50)" />
-              <rect x="43" y="2" width="14" height="20" rx="3" transform="rotate(180 50 50)" />
-              <rect x="43" y="2" width="14" height="20" rx="3" transform="rotate(225 50 50)" />
-              <rect x="43" y="2" width="14" height="20" rx="3" transform="rotate(270 50 50)" />
-              <rect x="43" y="2" width="14" height="20" rx="3" transform="rotate(315 50 50)" />
-              <circle cx="50" cy="50" r="34" />
-            </g>
-            <circle cx="50" cy="50" r="20" class="text-base-200" fill="currentColor" />
-            <circle cx="50" cy="50" r="9" class="text-accent" fill="currentColor" />
-          </svg>
-          <span class="font-serif font-black text-xl leading-none">
-            ROUE <span class="text-primary">LIBRE</span>
-          </span>
-        </a>
-      </div>
-
-      <!-- Menu bureau -->
-      <nav class="navbar-center hidden md:flex">
-        <ul class="menu menu-horizontal gap-1">
-          <li><a href="./index.html" class="menu-active" aria-current="page">Accueil</a></li>
-          <li><a href="./jeu.html">Le jeu</a></li>
-          <li><a href="./contact.html">Contact</a></li>
-        </ul>
-      </nav>
-
-      <!-- Son + thème -->
-      <div class="navbar-end gap-2">
-        <button id="bouton-son" class="btn btn-ghost btn-circle" aria-label="Activer le son">
-          <span class="text-xl"><span id="icone-son" class="icon-volume-x"></span></span>
-        </button>
-
-        <label class="flex items-center gap-2">
-          <span class="icon-moon"></span>
-          <input type="checkbox" value="roue-jour" class="toggle theme-controller" aria-label="Thème clair" />
-          <span class="icon-sun"></span>
-        </label>
-      </div>
-
+      <button id="bouton-son" class="btn btn-ghost btn-circle text-xl" aria-label="Son">
+        <span id="icone-son" class="icon-volume-x"></span>
+      </button>
+      <input type="checkbox" value="roue-jour" class="toggle theme-controller" aria-label="Thème clair" />
     </header>
 
-    <!-- ===== MAIN (change d'une page à l'autre) ===== -->
-    <main>
-      <h1 class="font-serif text-5xl font-black text-center p-10">
-        ROUE <span class="text-primary">LIBRE</span>
-      </h1>
+       <main>
+
+      <!-- HERO -->
+      <section class="hero min-h-[85vh]">
+        <div class="hero-content flex-col lg:flex-row-reverse gap-10">
+          <img src="./src/assets/images/cover.webp" alt="Affiche du jeu Roue Libre" class="w-full max-w-lg rounded-box shadow-2xl" />
+          <div class="text-center lg:text-left">
+            <h1 id="titre-hero" class="font-serif font-black text-6xl md:text-7xl">
+              ROUE <span class="text-primary">LIBRE</span>
+            </h1>
+            <p id="slogan" class="mt-4 tracking-widest uppercase opacity-80">Répare. Fuis. Avant la fin du temps.</p>
+            <p class="mt-6 max-w-md">
+              Un monde post-apocalyptique. Une voiture en panne. Cinq minutes pour retrouver les pièces manquantes, la réparer et t'enfuir.
+            </p>
+            <!-- ✏️ ton vrai lien itch.io -->
+            <a id="bouton-jouer" href="https://itch.io" target="_blank" class="btn btn-primary btn-lg mt-8">
+              <span class="icon-play"></span> Jouer sur itch.io
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONCEPT EN 3 ÉTAPES -->
+      <section class="bg-base-200 py-20 px-4">
+        <div class="max-w-5xl mx-auto grid gap-6 md:grid-cols-3">
+          <div class="carte card bg-base-100 shadow">
+            <div class="card-body items-center text-center">
+              <span class="text-4xl text-primary"><span class="icon-map"></span></span>
+              <h2 class="card-title font-serif text-2xl">Explore</h2>
+              <p>Parcours la ville en ruine et le désert à la recherche des pièces marquées d'un cercle rouge.</p>
+            </div>
+          </div>
+          <div class="carte card bg-base-100 shadow">
+            <div class="card-body items-center text-center">
+              <span class="text-4xl text-primary"><span class="icon-wrench"></span></span>
+              <h2 class="card-title font-serif text-2xl">Répare</h2>
+              <p>Rapporte chaque pièce et maintiens E pour remettre ta voiture en état.</p>
+            </div>
+          </div>
+          <div class="carte card bg-base-100 shadow">
+            <div class="card-body items-center text-center">
+              <span class="text-4xl text-primary"><span class="icon-timer"></span></span>
+              <h2 class="card-title font-serif text-2xl">Fuis</h2>
+              <p>Le compte à rebours ne pardonne pas : 5 minutes par niveau, pas une de plus.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- LANCEMENT -->
+      <section id="lancement" class="py-20 px-4">
+        <div class="max-w-3xl mx-auto text-center">
+          <h2 class="font-serif font-black text-4xl md:text-5xl">Lancement</h2>
+
+          <div class="grid gap-6 sm:grid-cols-2 mt-10">
+            <div class="infos card bg-base-200">
+              <div class="card-body items-center">
+                <span class="text-3xl text-secondary"><span class="icon-calendar"></span></span>
+                <h3 class="card-title">Date de sortie</h3>
+                <p>17 décembre 2026</p> <!-- ✏️ -->
+              </div>
+            </div>
+            <div class="infos card bg-base-200">
+              <div class="card-body items-center">
+                <span class="text-3xl text-secondary"><span class="icon-monitor"></span></span>
+                <h3 class="card-title">Plateforme</h3>
+                <p>Windows</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Widget itch.io ✏️ remplace XXXXXX -->
+          <div class="mt-10 flex justify-center">
+            <iframe src="https://itch.io/embed/XXXXXX" width="552" height="167" frameborder="0" class="max-w-full" loading="lazy"></iframe>
+          </div>
+        </div>
+      </section>
+
     </main>
 
-    <!-- ===== FOOTER (identique sur les 3 pages) ===== -->
     <footer class="footer footer-center bg-base-200 p-6 text-sm">
       <aside>
         <p>
@@ -90,6 +121,8 @@
       </aside>
     </footer>
 
+    <audio id="musique" src="./src/assets/audio/musique.mp3" loop></audio>
+        <audio id="son-clic" src="./src/assets/audio/horloge.wav"></audio>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>

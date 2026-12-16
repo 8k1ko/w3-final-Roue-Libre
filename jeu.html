@@ -8,75 +8,114 @@
   </head>
   <body class="grid grid-rows-[auto_1fr_auto] min-h-screen">
 
-    <!-- ===== HEADER (identique sur les 3 pages) ===== -->
-    <header class="navbar bg-base-200 px-4 sticky top-0 z-50">
+    <header class="navbar bg-base-200 px-4 gap-2 sticky top-0 z-50">
+      <a href="./index.html" class="flex items-center gap-2">
+        <svg id="logo-engrenage" class="w-10 h-10 text-primary" viewBox="0 0 100 100">
+          <circle cx="50" cy="50" r="38" fill="none" stroke="currentColor" stroke-width="14" stroke-dasharray="12 8" />
+          <circle cx="50" cy="50" r="28" fill="currentColor" />
+          <circle cx="50" cy="50" r="10" class="text-accent" fill="currentColor" />
+        </svg>
+        <span class="hidden sm:inline font-serif font-black text-xl">ROUE <span class="text-primary">LIBRE</span></span>
+      </a>
 
-      <div class="navbar-start">
-        <!-- Menu mobile -->
-        <div class="dropdown md:hidden">
-          <div tabindex="0" role="button" class="btn btn-ghost btn-circle" aria-label="Menu">
-            <span class="text-xl"><span class="icon-menu"></span></span>
-          </div>
-          <ul tabindex="0" class="menu dropdown-content bg-base-200 rounded-box z-50 mt-3 w-52 p-2 shadow">
-            <li><a href="./index.html">Accueil</a></li>
-            <li><a href="./jeu.html" class="menu-active" aria-current="page">Le jeu</a></li>
-            <li><a href="./contact.html">Contact</a></li>
-          </ul>
-        </div>
+      <ul class="menu menu-horizontal menu-sm md:menu-md mx-auto">
+        <li><a href="./index.html">Accueil</a></li>
+        <li><a href="./jeu.html" class="menu-active">Le jeu</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
 
-        <!-- Logo -->
-        <a href="./index.html" class="flex items-center gap-2">
-          <svg id="logo-engrenage" class="w-10 h-10 text-primary" viewBox="0 0 100 100" aria-hidden="true">
-            <g fill="currentColor">
-              <rect x="43" y="2" width="14" height="20" rx="3" />
-              <rect x="43" y="2" width="14" height="20" rx="3" transform="rotate(45 50 50)" />
-              <rect x="43" y="2" width="14" height="20" rx="3" transform="rotate(90 50 50)" />
-              <rect x="43" y="2" width="14" height="20" rx="3" transform="rotate(135 50 50)" />
-              <rect x="43" y="2" width="14" height="20" rx="3" transform="rotate(180 50 50)" />
-              <rect x="43" y="2" width="14" height="20" rx="3" transform="rotate(225 50 50)" />
-              <rect x="43" y="2" width="14" height="20" rx="3" transform="rotate(270 50 50)" />
-              <rect x="43" y="2" width="14" height="20" rx="3" transform="rotate(315 50 50)" />
-              <circle cx="50" cy="50" r="34" />
-            </g>
-            <circle cx="50" cy="50" r="20" class="text-base-200" fill="currentColor" />
-            <circle cx="50" cy="50" r="9" class="text-accent" fill="currentColor" />
-          </svg>
-          <span class="font-serif font-black text-xl leading-none">
-            ROUE <span class="text-primary">LIBRE</span>
-          </span>
-        </a>
-      </div>
-
-      <!-- Menu bureau -->
-      <nav class="navbar-center hidden md:flex">
-        <ul class="menu menu-horizontal gap-1">
-          <li><a href="./index.html">Accueil</a></li>
-          <li><a href="./jeu.html" class="menu-active" aria-current="page">Le jeu</a></li>
-          <li><a href="./contact.html">Contact</a></li>
-        </ul>
-      </nav>
-
-      <!-- Son + thème -->
-      <div class="navbar-end gap-2">
-        <button id="bouton-son" class="btn btn-ghost btn-circle" aria-label="Activer le son">
-          <span class="text-xl"><span id="icone-son" class="icon-volume-x"></span></span>
-        </button>
-
-        <label class="flex items-center gap-2">
-          <span class="icon-moon"></span>
-          <input type="checkbox" value="roue-jour" class="toggle theme-controller" aria-label="Thème clair" />
-          <span class="icon-sun"></span>
-        </label>
-      </div>
-
+      <button id="bouton-son" class="btn btn-ghost btn-circle text-xl" aria-label="Son">
+        <span id="icone-son" class="icon-volume-x"></span>
+      </button>
+      <input type="checkbox" value="roue-jour" class="toggle theme-controller" aria-label="Thème clair" />
     </header>
 
-    <!-- ===== MAIN (change d'une page à l'autre) ===== -->
-    <main>
-      <h1 class="font-serif text-5xl font-black text-center p-10">Le jeu</h1>
+        <main>
+
+      <!-- CONCEPT ET UNIVERS -->
+      <section class="py-16 px-4">
+        <div class="max-w-3xl mx-auto text-center">
+          <h1 id="titre-jeu" class="font-serif font-black text-5xl md:text-6xl">Le jeu</h1>
+          <p class="mt-6 text-lg">
+            <strong>Roue Libre</strong> est un jeu d'aventure 3D à la troisième personne. Tu incarnes un survivant
+            dans un monde post-apocalyptique. Ta voiture est en panne et il lui manque des pièces.
+            Explore la carte, retrouve-les, rapporte-les et répare la voiture avant la fin du compte à rebours de 5 minutes.
+          </p>
+        </div>
+      </section>
+
+      <!-- VIDÉO -->
+      <section class="px-4 pb-16">
+        <div class="max-w-4xl mx-auto">
+          <video controls poster="./src/assets/images/cover.webp" class="w-full rounded-box shadow-xl">
+            <source src="./src/assets/videos/trailer.mp4" type="video/mp4" />
+            Votre navigateur ne supporte pas la vidéo.
+          </video>
+        </div>
+      </section>
+
+      <!-- PARCOURS DU JOUEUR -->
+      <section class="bg-base-200 py-20 px-4">
+        <div class="max-w-5xl mx-auto">
+          <h2 class="font-serif font-black text-4xl text-center">Le parcours</h2>
+          <p class="text-center mt-4 opacity-80">3 niveaux de difficulté croissante : plus tu avances, plus il y a de pièces à trouver.</p>
+
+          <div class="grid gap-6 md:grid-cols-3 mt-10">
+            <div class="niveau card bg-base-100 shadow">
+              <figure><img src="./src/assets/images/niveau-1.webp" alt="Niveau 1, la ville" loading="lazy" class="aspect-16/9 object-cover" /></figure>
+              <div class="card-body">
+                <div class="badge badge-primary">Niveau 1</div>
+                <h3 class="card-title font-serif">La ville en ruine</h3>
+                <p>Une ville post-apocalyptique au coucher du soleil. Une pièce à retrouver.</p>
+              </div>
+            </div>
+            <div class="niveau card bg-base-100 shadow">
+              <figure><img src="./src/assets/images/niveau-2.webp" alt="Niveau 2, le désert" loading="lazy" class="aspect-16/9 object-cover" /></figure>
+              <div class="card-body">
+                <div class="badge badge-primary">Niveau 2</div>
+                <h3 class="card-title font-serif">Le désert</h3>
+                <p>Un désert jonché d'épaves de voitures. Deux pièces à retrouver.</p>
+              </div>
+            </div>
+            <div class="niveau card bg-base-100 shadow">
+              <figure><img src="./src/assets/images/niveau-3.webp" alt="Niveau 3, le dernier défi" loading="lazy" class="aspect-16/9 object-cover" /></figure>
+              <div class="card-body">
+                <div class="badge badge-primary">Niveau 3</div>
+                <h3 class="card-title font-serif">Le dernier défi</h3>
+                <p>L'ultime course contre la montre. Trois pièces à retrouver.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Touche supplémentaire : Chart.js -->
+          <div class="max-w-xl mx-auto mt-16">
+            <canvas id="graphique-pieces"></canvas>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTRÔLES -->
+      <section id="controles" class="py-20 px-4">
+        <div class="max-w-2xl mx-auto">
+          <h2 class="font-serif font-black text-4xl text-center">Les contrôles</h2>
+          <table class="table mt-10">
+            <tbody>
+              <tr><td>Se déplacer</td><td><kbd class="kbd">W</kbd> <kbd class="kbd">A</kbd> <kbd class="kbd">S</kbd> <kbd class="kbd">D</kbd></td></tr>
+              <tr><td>Regarder autour</td><td><kbd class="kbd">Souris</kbd></td></tr>
+              <tr><td>Courir</td><td><kbd class="kbd">Shift</kbd></td></tr>
+              <tr><td>Sauter</td><td><kbd class="kbd">Espace</kbd></td></tr>
+              <tr><td>Ramasser une pièce / réparer</td><td>Maintenir <kbd class="kbd">E</kbd></td></tr>
+            </tbody>
+          </table>
+          <div class="alert mt-6">
+            <span class="icon-info"></span>
+            <span>Maintiens E dans une zone : un cercle se remplit autour de la touche, puis l'action se déclenche.</span>
+          </div>
+        </div>
+      </section>
+
     </main>
 
-    <!-- ===== FOOTER (identique sur les 3 pages) ===== -->
     <footer class="footer footer-center bg-base-200 p-6 text-sm">
       <aside>
         <p>
@@ -88,6 +127,7 @@
       </aside>
     </footer>
 
+    <audio id="musique" src="./src/assets/audio/musique.mp3" loop></audio>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
