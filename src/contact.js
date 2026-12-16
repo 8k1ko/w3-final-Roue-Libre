@@ -28,12 +28,9 @@ if (formulaire) {
         formulaire.reset()
       })
       .catch((error) => {
-        console.error("EmailJS send failed:", error)
+        console.error("EmailJS :", error)
         retour.className = "alert alert-error"
-        const detail = error && (error.text || error.message)
-        retour.textContent = detail
-          ? `Échec EmailJS : ${detail}`
-          : "Échec EmailJS. Aucun détail fourni; vérifie la console du navigateur."
+        retour.textContent = "Oups ! L'envoi a échoué. Veuillez réessayer plus tard."
       })
       .finally(() => {
         bouton.disabled = false
