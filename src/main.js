@@ -36,3 +36,14 @@ boutonSon.addEventListener("click", () => {
     iconeSon.className = "icon-volume-x"
   }
 })
+
+// ===== Effet sonore (accueil seulement) =====
+const boutonJouer = document.querySelector("#bouton-jouer")
+const sonClic = document.querySelector("#son-clic")
+
+if (boutonJouer) {
+  boutonJouer.addEventListener("click", () => {
+    sonClic.currentTime = 0
+    sonClic.play()
+  })
+}
